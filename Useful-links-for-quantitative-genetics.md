@@ -1,0 +1,1 @@
+[Introduction to BLUP](https://rpubs.com/amputz/BLUP)
